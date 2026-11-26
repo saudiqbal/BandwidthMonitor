@@ -62,14 +62,16 @@ background: #d4d4d4;
 </style>
 </head>
 <body>
-<div class="header">
-<span class="headerlogo">Bandwidth Monitor</span>
-<input class="menu-btn" type="checkbox" id="menu-btn" />
-<label class="menu-icon" for="menu-btn"><span class="navicon"></span></label>
-<ul class="menu">
-<li><a href="<?php echo $Homeurl; ?>">Home</a></li>
-</ul>
+<header class="commonnavbar">
+<div class="nav-left">
+<span class="nav-logo">Bandwidth Monitor</span>
 </div>
+<div class="nav-right">
+<span class="navlinks">
+<a href="<?php echo $Homeurl; ?>" class="nav-link">Home</a>
+</span>
+</div>
+</header>
 <div class="content">
 <div class="card">
 <div class="primary-title">
