@@ -175,6 +175,8 @@ else {
 }
 }?>],
 datasets: [{
+maxBarThickness: 100,
+minBarLength: 2,
 label: 'Rx',
 backgroundColor: "rgba(255, 111, 0, 0.70)",
 data: [<?php $i = 0;
@@ -187,6 +189,8 @@ echo $row['rxtotal'] . ",";
 }
 }?>],
 }, {
+maxBarThickness: 100,
+minBarLength: 2,
 label: 'Tx',
 backgroundColor: "rgba(255, 0, 0, 0.70)",
 data: [<?php $i = 0;
@@ -241,6 +245,8 @@ else {
 }
 }?>],
 datasets: [{
+maxBarThickness: 100,
+minBarLength: 2,
 label: 'Rx',
 backgroundColor: "rgba(255, 111, 0, 0.70)",
 data: [<?php $i = 0;
@@ -253,6 +259,8 @@ echo $row['rxtotal'] . ",";
 }
 }?>],
 }, {
+maxBarThickness: 100,
+minBarLength: 2,
 label: 'Tx',
 backgroundColor: "rgba(255, 0, 0, 0.70)",
 data: [<?php $i = 0;
@@ -307,6 +315,8 @@ else {
 }
 }?>],
 datasets: [{
+maxBarThickness: 100,
+minBarLength: 2,
 label: 'Rx',
 backgroundColor: "rgba(255, 111, 0, 0.70)",
 data: [<?php $i = 0;
@@ -319,6 +329,8 @@ echo $row['rxtotal'] . ",";
 }
 }?>],
 }, {
+maxBarThickness: 100,
+minBarLength: 2,
 label: 'Tx',
 backgroundColor: "rgba(255, 0, 0, 0.70)",
 data: [<?php $i = 0;
@@ -373,6 +385,8 @@ else {
 }
 }?>],
 datasets: [{
+maxBarThickness: 100,
+minBarLength: 2,
 label: 'Rx',
 backgroundColor: "rgba(255, 111, 0, 0.70)",
 data: [<?php $i = 0;
@@ -385,6 +399,8 @@ echo $row['rxtotal'] . ",";
 }
 }?>],
 }, {
+maxBarThickness: 100,
+minBarLength: 2,
 label: 'Tx',
 backgroundColor: "rgba(255, 0, 0, 0.70)",
 data: [<?php $i = 0;
